@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/levelup
+    username: levelup
+    password: levelup
+  jpa:
+    hibernate:
+      ddl-auto: update
+app:
+  min-xp-today: 30
