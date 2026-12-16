@@ -1,4 +1,4 @@
-# LevelUp – plano de estudos com XP e recompensas
+# LevelUp – plano de estudos
 
 1. `docker compose up -d`            (Postgres)
 2. `cd backend && ./mvnw spring-boot:run`  ou `mvn spring-boot:run`  (porta 8080, Java 21)
